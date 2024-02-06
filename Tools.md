@@ -1,0 +1,19 @@
+## Recording a terminal session
+
+`asciinema`
+
+Example: `asciinema rec neofetch.cast`
+
+## Create menu
+
+`dialogue`
+
+https://bash.cyberciti.biz/guide/Bash_display_dialog_boxes
+
+Set the TERM variable to "linux", ex. `TERM=linux` to ensure that the ASCII graphics works in the terminal.
+
+`dialog --title "Hello" --msgbox 'Hello world!' 6 20`
+
+
+
+
