@@ -1,4 +1,8 @@
-Bullseye `cat /etc/os-release`
+# Issue known
+
+This is a known issue that the maintainers refuse to fix.
+
+### Bullseye `cat /etc/os-release`
 
 ```
 PRETTY_NAME="Raspbian GNU/Linux 11 (bullseye)"
@@ -13,7 +17,7 @@ SUPPORT_URL="http://www.raspbian.org/RaspbianForums"
 BUG_REPORT_URL="http://www.raspbian.org/RaspbianBugs"
 ```
 
-Bookworm `cat /etc/os-release`
+### Bookworm `cat /etc/os-release`
 
 ```
 PRETTY_NAME="Debian GNU/Linux 12 (bookworm)"
@@ -27,7 +31,7 @@ SUPPORT_URL="https://www.debian.org/support"
 BUG_REPORT_URL="https://bugs.debian.org/"
 ```
 
-To be consequent it should look like this in "Bookworm":
+### This is how it should look like in "Bookworm" if the OS team had done its ...
 
 ```
 PRETTY_NAME="Raspberry Pi OS GNU/Linux 12 (bookworm)"
