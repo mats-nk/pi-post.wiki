@@ -1,0 +1,43 @@
+Bullseye `cat /etc/os-release`
+
+```
+PRETTY_NAME="Raspbian GNU/Linux 11 (bullseye)"
+NAME="Raspbian GNU/Linux"
+VERSION_ID="11"
+VERSION="11 (bullseye)"
+VERSION_CODENAME=bullseye
+ID=raspbian
+ID_LIKE=debian
+HOME_URL="http://www.raspbian.org/"
+SUPPORT_URL="http://www.raspbian.org/RaspbianForums"
+BUG_REPORT_URL="http://www.raspbian.org/RaspbianBugs"
+```
+
+Bookworm `cat /etc/os-release`
+
+```
+PRETTY_NAME="Debian GNU/Linux 12 (bookworm)"
+NAME="Debian GNU/Linux"
+VERSION_ID="12"
+VERSION="12 (bookworm)"
+VERSION_CODENAME=bookworm
+ID=debian
+HOME_URL="https://www.debian.org/"
+SUPPORT_URL="https://www.debian.org/support"
+BUG_REPORT_URL="https://bugs.debian.org/"
+```
+
+To be consequent it should look like this in "Bookworm":
+
+```
+PRETTY_NAME="Raspberry Pi OS GNU/Linux 12 (bookworm)"
+NAME="Raspberry Pi OS GNU/Linux"
+VERSION_ID="12"
+VERSION="12 (bookworm)"
+VERSION_CODENAME=bookworm
+ID=raspbian
+ID_LIKE=debian
+HOME_URL="https://www.raspberrypi.com/software/"
+SUPPORT_URL="https://forums.raspberrypi.com/"
+BUG_REPORT_URL="https://github.com/raspberrypi/bookworm-feedback/issues/"
+```
