@@ -41,3 +41,8 @@ Templates for: ssh, samba, web and workstation
 
 ### Menu for "NTP" country??? or $1 arg?
 
+And need to figure out how to detect Bookworm / Bullseye
+
+Bullseye NTP config is stored in `/etc/ntp.conf`
+
+Bookworm  NTP config is stored in `/etc/ntpsec/ntp.conf`
