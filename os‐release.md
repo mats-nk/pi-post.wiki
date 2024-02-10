@@ -45,3 +45,17 @@ HOME_URL="https://www.raspberrypi.com/software/"
 SUPPORT_URL="https://forums.raspberrypi.com/"
 BUG_REPORT_URL="https://github.com/raspberrypi/bookworm-feedback/issues/"
 ```
+
+### Bash for testing what version it is. But there is no way of using `/etc/os-release` to check if it is a Raspberry Pi.
+```
+version=$(awk -F "=" '/VERSION_CODENAME/ {print $2}' /etc/os-release)
+#echo $version
+
+if [ $version = bookworm ]
+then
+  echo "This is" $version
+elif [ $version = bullseye ]
+then
+  echo "This is" $version
+fi
+```
