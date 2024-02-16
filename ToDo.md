@@ -1,5 +1,12 @@
 # "This is planned additions
 
+## Include other projects
+
+https://github.com/lbussy/BASH-RaspberryPI-System-Backup
+
+
+
+
 ## Menu system if invoked, not by default
 
 
